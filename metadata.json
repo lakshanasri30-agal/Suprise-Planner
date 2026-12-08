@@ -1,0 +1,6 @@
+{
+  "name": "Surprise Planner",
+  "description": "Tell us who you're surprising. We'll plan the rest. AI-powered surprise event planning platform with personalized plans, location intelligence, and secret coordination.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
